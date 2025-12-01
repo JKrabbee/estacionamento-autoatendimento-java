@@ -1,0 +1,90 @@
+Sistema de Autoatendimento - Estacionamento Feevale
+
+Este projeto é um sistema de software desenvolvido como Trabalho Final da disciplina de Programação I. O objetivo é simular um quiosque de autoatendimento para um estacionamento rotativo, aplicando conceitos fundamentais de Orientação a Objetos.
+
+📋 Funcionalidades
+
+O sistema permite simular o fluxo completo de um veículo no estacionamento:
+
+Entrada (Totem):
+
+Geração de ticket único com registro de hora de entrada.
+
+Validação de placa obrigatória.
+
+Consulta de Preço:
+
+Cálculo automático do valor com base no tempo de permanência.
+
+Regra de negócio: Tolerância/Cobrança mínima de 1 hora.
+
+Pagamento:
+
+Simulação de pagamento do ticket.
+
+Mudança de status de EM_ABERTO para PAGO.
+
+Saída (Cancela):
+
+Validação se o ticket está pago antes de liberar a saída.
+
+Encerramento do ciclo de vida do atendimento (FINALIZADO).
+
+🛠️ Tecnologias Utilizadas
+
+Linguagem: Java (JDK 21)
+
+Interface Gráfica: JavaFX
+
+Gerenciamento de Dependências: Maven
+
+Conceitos de OO:
+
+Herança: Classe TicketEstacionamento herda de Atendimento.
+
+Polimorfismo: Cálculo de valor sobrescrito (calcularTotal).
+
+Encapsulamento: Atributos privados e acesso via Controller.
+
+Abstração: Classe abstrata Atendimento definindo o contrato.
+
+🚀 Como Executar o Projeto
+
+Pré-requisitos
+
+Java JDK 11 ou superior instalado.
+
+Maven instalado (ou usar o wrapper do projeto).
+
+Passos
+
+Clone este repositório:
+
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+
+Acesse a pasta do projeto:
+
+cd nome-do-projeto
+
+
+Execute via Maven:
+
+mvn clean javafx:run
+
+
+📂 Estrutura do Projeto
+
+A organização dos pacotes segue o padrão MVC (Model-View-Controller):
+
+src/main/java/feevale/model: Classes de domínio (Atendimento, TicketEstacionamento, StatusAtendimento).
+
+src/main/java/feevale/controller: Lógica de negócio (EstacionamentoController).
+
+src/main/resources/feevale: Arquivos de interface (.fxml) e estilos (.css).
+
+👥 Autores
+
+João Krabbe - Desenvolvimento e Modelagem
+
+Trabalho desenvolvido para a disciplina de Programação I.
