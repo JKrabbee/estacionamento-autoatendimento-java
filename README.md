@@ -65,9 +65,9 @@ O sistema permite simular o fluxo completo de um veículo no estacionamento:
 
 ### Passos
 
-1.  git clone \[https://github.com/seu-usuario/seu-repositorio.git\](https://github.com/seu-usuario/seu-repositorio.git)
+1.  `git clone https://github.com/JKrabbee/estacionamento-autoatendimento-java.git`
     
-2.  cd nome-do-projeto
+2.  `cd estacionamento-autoatendimento-java`
     
 3.  mvn clean javafx:run
     
